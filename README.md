@@ -1,8 +1,18 @@
-# Product-Sales-Analysis-with-Tableau
-The project demonstrates the analysis of the customer sales via the tableau dashboard.It
-shows analysis about the revenue per state,revenue per region,gender wise sales,revenue
-based on month,quantity discount relation and revenue based on age.
+# Product Sales Analysis Project
+**Submitted by: Ankit**
 
-Project Link: https://public.tableau.com/app/profile/komal.sandeep.rane/viz/BDAProject_16476157595660/ProductSalesAnalysis
+## Project Overview
+This project presents a detailed analysis of customer sales using a Tableau dashboard. It provides insights into revenue distribution across different parameters to help in business decision-making.
 
-![Product Sales Analysis (1)](https://user-images.githubusercontent.com/52834981/166115799-16443efe-acfa-492c-b504-e938f910a589.png)
+## Key Analysis
+* **Revenue Per State:** Regional sales performance.
+* **Monthly Trends:** Revenue growth over time.
+* **Demographics:** Sales analysis based on Gender and Age.
+* **Quantity & Discounts:** Relationship between sales volume and pricing.
+
+## Live Dashboard
+https://public.tableau.com/app/profile/ankit.singh3029/viz/BDAProject_17735148854230/ProductSalesAnalysis?publish=yes
+
+## Tools Used
+* Tableau
+* MS Excel
